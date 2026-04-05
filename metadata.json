@@ -1,0 +1,7 @@
+{
+  "name": "Lucky Fashion Shop",
+  "description": "A modern, premium fashion boutique website featuring a curated collection of trending styles, e-commerce functionality, and fashion insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
